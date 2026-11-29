@@ -1,6 +1,6 @@
 91ba222b8e9fea34cf3386fc5323beb9908789055f22ce3b5c3c9c8e0c896ce1  ./.gitattributes
 ffcd72b1dd8ada98ef9f4357b1039b15ef83d3ff06afa52f8e160753dd3b5023  ./.github/workflows/ci.yml
-507fcb4025d9d227ee5427808eef4d4076d2587baa683067fbe8a865c3e89268  ./ECOSYSTEM.json
+13668c8c45f1303eccb19d6ae104f4810f2b7e28255557f9723c59c5bc754236  ./ECOSYSTEM.json
 b80cb3478a117e1d79f4b5ad0bc6c8b4d17a791a4cfba2e226da4e5d2ffac53f  ./README.md
 e321e817f34ff56f1ad75fde1a79fbd360beee2299267bb6037315ec7aadb328  ./docs/ECOSYSTEM_ARCHITECTURE.md
 fdf9d27a38e5e19c723be5f2fa06b96f173f634e5163d3627b87a9aa33c75ed4  ./index.html
@@ -18,7 +18,7 @@ dc917cafdf0ffc5d768c63a2f5fd8271824519d8f3383e5da7458c8b377e71c2  ./portable/fil
 a6a61f593481e55361c4a89468e2ee7ccfc86c4cb6f7e6eba8d6f5396e502cfb  ./portable/files/omar-03-post-resume.pdf
 e1c85dc6b1da8c17e910d94aa3aeac5d28df21be0641c774ad6161f7731c152c  ./portable/files/omar-04-placement-report.pdf
 f7a947009ce6b6cfb2413cebb2de5602814c172663680f35cd93b077bd093116  ./portable/files/omar-05-partner-brief.pdf
-e93377a40a640ec73c6697201a33b603f2e5a635b264dcfa94c92b9abeb978b3  ./portable/files/omar-06-counts.csv
+13da1e8c0680a2e22ef8cc885813c9deb38f9ca6fb08f97549810510b6fee08d  ./portable/files/omar-06-counts.csv
 1000055460e15db8d080c7b05d2085ace4d07fa6c83e199b9c07bb3586638f6e  ./portable/files/omar-07-scorecard.pdf
 5ea8b24d15d90b6a8a21dc53f751fceafd08331515a6cb6a6a8c91a5b93e4905  ./portable/files/scott-demo-guide.pdf
 af5ae4f9dad016c7730db6b2f1dcd52c655c6737fe24a99576dbe4f39e501a61  ./portable/index.html
@@ -62,7 +62,7 @@ dc917cafdf0ffc5d768c63a2f5fd8271824519d8f3383e5da7458c8b377e71c2  ./site/campus/
 a6a61f593481e55361c4a89468e2ee7ccfc86c4cb6f7e6eba8d6f5396e502cfb  ./site/campus/downloads/omar-03-post-resume.pdf
 e1c85dc6b1da8c17e910d94aa3aeac5d28df21be0641c774ad6161f7731c152c  ./site/campus/downloads/omar-04-placement-report.pdf
 f7a947009ce6b6cfb2413cebb2de5602814c172663680f35cd93b077bd093116  ./site/campus/downloads/omar-05-partner-brief.pdf
-e93377a40a640ec73c6697201a33b603f2e5a635b264dcfa94c92b9abeb978b3  ./site/campus/downloads/omar-06-counts.csv
+13da1e8c0680a2e22ef8cc885813c9deb38f9ca6fb08f97549810510b6fee08d  ./site/campus/downloads/omar-06-counts.csv
 1000055460e15db8d080c7b05d2085ace4d07fa6c83e199b9c07bb3586638f6e  ./site/campus/downloads/omar-07-scorecard.pdf
 5ea8b24d15d90b6a8a21dc53f751fceafd08331515a6cb6a6a8c91a5b93e4905  ./site/campus/downloads/scott-demo-guide.pdf
 daacaf4ecaebc29855fb3c522635c21c6de13634e35f52f7205799a3493689fc  ./site/campus/files/Fieldwork-Presentation.zip

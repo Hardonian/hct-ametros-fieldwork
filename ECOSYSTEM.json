@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedUtc": "2026-11-29T02:25:00Z",
-  "ecosystem": "HCT x Ametros x McGraw Hill — Career Readiness Ecosystem",
+  "ecosystem": "HCT x Ametros x McGraw Hill \u2014 Career Readiness Ecosystem",
   "baseline": {
     "gatesVerified": 0,
     "gatesTotal": 9,
@@ -57,8 +57,8 @@
     "assets": [
       {
         "path": "site/campus/media/archive-chapters.vtt",
-        "bytes": 515,
-        "sha256": "8e5d19da72d227472effbb9453becf8dbcbbefa93f231b30dad3d15562958b46"
+        "bytes": 484,
+        "sha256": "4c1658e328ee75c9450d146e24acc4a47743954acccf7c30f5b39261d516325b"
       },
       {
         "path": "site/campus/media/archive.jpg",
@@ -102,8 +102,8 @@
       },
       {
         "path": "site/campus/media/omar-chapters.vtt",
-        "bytes": 303,
-        "sha256": "c29144fb4a91ce0b742c4984f9f4e26df02403934d8fa081dbbbec5d2e98062e"
+        "bytes": 284,
+        "sha256": "d3fcec7f4d3ea8cd7e1c43ad3ce3c6c95c707921ef6ac6d4b8a8cd6ee099c352"
       },
       {
         "path": "site/campus/media/omar.jpg",
@@ -163,7 +163,9 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-04"],
+      "relatedGates": [
+        "G-04"
+      ],
       "note": "Fictional rehearsal role descriptions in hct-ametros-fieldwork illustrate the workflow; DOC-01 in apex-readiness-evidence awaits the authoritative institutional PDF."
     },
     {
@@ -175,7 +177,9 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-04"],
+      "relatedGates": [
+        "G-04"
+      ],
       "note": "Fictional pre-placement resumes do not substitute for institutional learner baseline submissions."
     },
     {
@@ -187,7 +191,9 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-04"],
+      "relatedGates": [
+        "G-04"
+      ],
       "note": "Fictional post-placement resumes illustrate revision structure only."
     },
     {
@@ -202,7 +208,10 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-04", "G-05"],
+      "relatedGates": [
+        "G-04",
+        "G-05"
+      ],
       "note": "Illustrative scorecard (24/28) and reconstructed partner exhibits are teaching examples; Gate G-05 still requires an approved HCT rubric and calibration record."
     },
     {
@@ -213,7 +222,10 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-01", "G-06"],
+      "relatedGates": [
+        "G-01",
+        "G-06"
+      ],
       "note": "Scott's timed rehearsal cue card is public demo guidance; DOC-05 tracks the authorised institutional presenter brief."
     },
     {
@@ -224,7 +236,10 @@
       ],
       "rehearsalFictionalOnly": true,
       "satisfiesVaultSlot": false,
-      "relatedGates": ["G-04", "G-06"],
+      "relatedGates": [
+        "G-04",
+        "G-06"
+      ],
       "note": "Rehearsal pack START_HERE.txt documents workshop procedure; DOC-06 tracks the approved institutional facilitator run sheet."
     }
   ],
