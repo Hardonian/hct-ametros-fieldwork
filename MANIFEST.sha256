@@ -1,7 +1,7 @@
 91ba222b8e9fea34cf3386fc5323beb9908789055f22ce3b5c3c9c8e0c896ce1  ./.gitattributes
 ffcd72b1dd8ada98ef9f4357b1039b15ef83d3ff06afa52f8e160753dd3b5023  ./.github/workflows/ci.yml
 13668c8c45f1303eccb19d6ae104f4810f2b7e28255557f9723c59c5bc754236  ./ECOSYSTEM.json
-b80cb3478a117e1d79f4b5ad0bc6c8b4d17a791a4cfba2e226da4e5d2ffac53f  ./README.md
+7262ccc8f926756e4c96620cf4a2ae7b0b5d57aaaa5dd6975a93201802ed3282  ./README.md
 e321e817f34ff56f1ad75fde1a79fbd360beee2299267bb6037315ec7aadb328  ./docs/ECOSYSTEM_ARCHITECTURE.md
 fdf9d27a38e5e19c723be5f2fa06b96f173f634e5163d3627b87a9aa33c75ed4  ./index.html
 9753f53259c19ebd52dac1e0ecb7f71fb554c2fa71cf65b0711fc01f3b043d2d  ./portable/campus-map.webp
