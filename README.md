@@ -1,6 +1,18 @@
 # HCT × Ametros — Fieldwork pilot readiness site
 
-Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readiness** experience, plus the unpacked portable presentation pack. This is a source-of-truth snapshot for IDE iteration — not a redesign and not a fabricated rebuild.
+Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readiness** experience, plus the unpacked portable presentation pack and ecosystem interconnect. This is a source-of-truth snapshot for IDE iteration — not a redesign and not a fabricated rebuild.
+
+## Connected repositories
+
+Canonical relationship and trust boundaries: [`Hardonian/apex-career-readiness/docs/REPO-MAP.md`](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/REPO-MAP.md) (plus [docs/ECOSYSTEM_ARCHITECTURE.md](docs/ECOSYSTEM_ARCHITECTURE.md) and [ECOSYSTEM.json](ECOSYSTEM.json) in this repo).
+
+| Repository | Visibility | Role |
+|---|---|---|
+| [`Hardonian/hct-ametros-fieldwork`](https://github.com/Hardonian/hct-ametros-fieldwork) | PUBLIC | Verbatim mirror of live Fieldwork `/campus/` & `/workspace/`, `EV-008` media recordings, and fictional Omar / Marian rehearsal pack (`ECOSYSTEM.json`) |
+| [`Hardonian/apex-career-readiness`](https://github.com/Hardonian/apex-career-readiness) | PUBLIC | Full interactive Project APEX simulation (React + TypeScript + Three.js): 6 modes, 6 zones, commercial simulator, 9-gate DAG board |
+| [`Hardonian/apex-readiness-evidence`](https://github.com/Hardonian/apex-readiness-evidence) | PRIVATE | Private SHA-256 vault for authoritative institutional HCT source PDFs (`DOC-01`–`DOC-06`, currently `0/6`); exports zero-PII `verification.json` receipts |
+
+Adjacent Future Horizon reference repositories (`Cred-bridge`, `WorkWorld`, `workflow-pilot-evidence`, `Venture4ward`) are catalogued in `ECOSYSTEM.json` as non-pilot references only. Nothing in this mirror promotes a pilot gate or asserts a validated outcome.
 
 ## Provenance
 
@@ -10,63 +22,62 @@ Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readin
 - Mirrored: 2026-11-29 (UTC), same-origin assets only
 - Reference conversation: https://chatgpt.com/share/6b0a14a8-6e94-83ea-a354-bcff59c670f9
 
-`site/MIRROR-MANIFEST.json` records every fetched path, source URL, byte count and SHA-256, plus the 13 live 404s found while crawling. Cloudflare's runtime-injected challenge script was stripped from mirrored HTML; the original `noindex,nofollow` meta tag was preserved.
+`site/MIRROR-MANIFEST.json` records every fetched path, source URL, byte count and SHA-256, plus the 12 download 404s and 1 non-asset `/campus/media/` directory 404 found while crawling. Cloudflare's runtime-injected challenge script was stripped from mirrored HTML; the original `noindex,nofollow` meta tag was preserved.
 
 ## Layout
 
 ```
-site/campus/      exact live campus app (HTML/CSS/JS, persona-data.json, media, files)
-site/workspace/   exact live pilot-readiness workspace page
-site/campus/downloads/  local copies of the PDFs the live host 404s on (see Evidence gaps)
-site/campus/{simulator,world,leadership,workshop,documents}.js  modules shipped in the
-                  portable pack but missing on the live campus host (see Evidence gaps)
-portable/         unpacked Fieldwork-Presentation.zip — full offline pack:
-                  world/workshop/simulator/leadership JS, CSS, campus-map.webp,
-                  Omar + Marian PDFs, captioned field recordings, CSV
+index.html                   local Ecosystem Hub linking /campus/, /portable/, /workspace/ & APEX
+ECOSYSTEM.json               machine-readable repo map, EV-008 media hashes & doc crosswalk
+docs/ECOSYSTEM_ARCHITECTURE.md  architecture, boundaries & live-host remediation checklist
+site/campus/                 exact live campus HTML/JS + restored CSS/JS/PDF/VTT assets from portable/
+site/workspace/              exact live pilot-readiness SSR workspace snapshot
+site/campus/downloads/       local copies of the 12 files the live host 404s on
+site/campus/files/           complete rehearsal PDFs/CSV/ZIPs referenced by campus.js Briefing dock
+portable/                    unpacked Fieldwork-Presentation.zip — full offline pack
+scripts/serve.py             unified local server routing /, /campus/, /portable/, /workspace/
+scripts/verify.py            checksum, JSON, zero-404 asset parity, hygiene & sibling verifier
 scripts/mirror-live-site.py  repeatable mirror tool (stdlib only)
-MANIFEST.sha256   checksums for every committed file
+MANIFEST.sha256              checksums for every committed file
 ```
 
 ## Run locally
 
-```bash
-python3 -m http.server 8080 --directory site/campus
-# open http://localhost:8080/
+Serve the unified ecosystem (routes `/`, `/campus/`, `/portable/`, `/workspace/` on a single port):
 
-python3 -m http.server 8081 --directory site/workspace
-# open http://localhost:8081/
+```bash
+python3 scripts/serve.py
+# Hub:      http://127.0.0.1:8080/
+# Campus:   http://127.0.0.1:8080/campus/
+# Portable: http://127.0.0.1:8080/portable/
 ```
 
-`portable/index.html` is the fuller offline variant (workshop, leadership, simulator, documents). Serve it directly from `portable/`; it expects relative `files/` and `media/` paths.
+Or serve `portable/` standalone:
+
+```bash
+python3 -m http.server 8081 --directory portable
+```
 
 Refresh the mirror from the live host:
 
 ```bash
 python3 scripts/mirror-live-site.py site
-find . -path ./.git -prune -o -type f ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 sha256sum > MANIFEST.sha256
+python3 scripts/verify.py --update-manifest
 ```
-
-## Connected repositories
-
-Canonical relationship and trust boundaries: [apex-career-readiness/docs/REPO-MAP.md](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/REPO-MAP.md).
-
-- [apex-career-readiness](https://github.com/Hardonian/apex-career-readiness) — public application that consumes this mirror as raw demonstration material. Its Technical mode renders the repo map in-app.
-- `apex-readiness-evidence` — private vault for the six named HCT source documents. The `omar-*` / `marian-*` scenario PDFs in this mirror are **not** those documents and must never be substituted for them.
-
-Nothing in this mirror promotes a pilot gate or asserts a validated outcome.
 
 ## Evidence gaps (honest baseline)
 
-- `persona-data.json` references 12 `/campus/downloads/*.pdf|zip` paths that return **404 on the live host**. Working copies are supplied under `site/campus/downloads/` from the portable pack; the live deployment still needs those paths fixed. No score, claim or outcome was invented to fill the gap.
-- Browser verification of the live campus produced 404s for `simulator.js` and `world.js`. Exact copies from the shipped portable pack are included in `site/campus/`, so the local mirror renders without those errors; the live host still needs them published.
-- Outstanding action: the 14 broken live-host paths (12 downloads + `simulator.js` + `world.js`) can only be fixed by whoever publishes the `chatgpt.site` deployment (assets are not in this repo's deploy path and the local Cloudflare token cannot authenticate). Publish them from this repo's `site/campus/` directory, then re-run the mirror script and confirm zero download failures. The crawl also logs one non-asset `/campus/media/` directory 404 from a CSS/JS reference; the media files themselves resolve.
+- `persona-data.json` references 12 `/campus/downloads/*.pdf|zip` paths (plus `omar-06-counts.csv` in `portable/files/` and `campus.js` Briefing dock links under `files/`) that return **404 on the live host**. Working copies are supplied under both `site/campus/downloads/` and `site/campus/files/` from the portable pack so the local mirror runs with zero 404s.
+- Browser verification of the live campus produced 404s for `simulator.js` and `world.js`, and `campus.js` dynamically loads `workshop.css` and `leadership.css`. Exact copies from the shipped portable pack are included in `site/campus/`.
+- Outstanding action: the 14 broken live-host paths (12 downloads + `simulator.js` + `world.js`, along with `workshop.css`, `leadership.css`, and `media/*-chapters.vtt` from `site/campus/`) can only be fixed by whoever publishes the `chatgpt.site` deployment (assets are not in this repo's deploy path and the local Cloudflare token cannot authenticate). Publish them from this repo's `site/campus/` directory, then re-run `scripts/mirror-live-site.py` and confirm zero download failures. The crawl also logs one non-asset `/campus/media/` directory 404 from a CSS/JS reference; the media files themselves resolve.
 - `https://yuta.ametroslearning.com/sign-in` is an external live Yuta link. No credentials, tokens or private learner data are included here.
-- The experience is a faculty-rehearsal prototype: recorded demonstrations and worked examples are labelled as such; nothing here asserts validated institutional outcomes.
+- The experience is a faculty-rehearsal prototype: fictional Omar Haddad / Marian Mansour materials (`omar-*` / `marian-*` PDFs) and the `24/28` worked example never satisfy `DOC-01`–`DOC-06` in `Hardonian/apex-readiness-evidence` or pass pilot gate `G-05`.
 - Live site serves `noindex,nofollow`; this mirror preserves that metadata. Repository visibility was flipped to PUBLIC on 2026-11-29 with explicit approval; a secret-pattern scan found no credentials, tokens, private keys or passwords in tracked content. Re-privatize if institutional review requires it.
 
 ## Verification
 
 ```bash
-sha256sum -c MANIFEST.sha256 | grep -v ': OK' || echo 'all checksums OK'
-python3 -m json.tool site/MIRROR-MANIFEST.json >/dev/null && echo 'manifest JSON OK'
+python3 scripts/verify.py
+# Or when apex-career-readiness and apex-readiness-evidence are checked out as siblings:
+python3 scripts/verify.py --check-siblings
 ```

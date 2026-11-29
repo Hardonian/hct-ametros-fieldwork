@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "updatedUtc": "2026-11-29T02:25:00Z",
+  "ecosystem": "HCT x Ametros x McGraw Hill — Career Readiness Ecosystem",
+  "baseline": {
+    "gatesVerified": 0,
+    "gatesTotal": 9,
+    "recordsVerified": 0,
+    "recordsTotal": 21,
+    "vaultDocsPresent": 0,
+    "vaultDocsRequired": 6,
+    "productionReadiness": "not assessed",
+    "sequencing": "LMS delivery first; CONNECT evaluated separately",
+    "connectFit": "open",
+    "demoOutcomesPassGates": false,
+    "liveHost": "https://hct-ametros-readiness.hardonia.chatgpt.site"
+  },
+  "repositories": [
+    {
+      "id": "fieldwork-mirror",
+      "name": "hct-ametros-fieldwork",
+      "owner": "Hardonian",
+      "visibility": "public",
+      "role": "Verbatim live-site mirror, media archive (EV-008), and offline fictional rehearsal pack",
+      "url": "https://github.com/Hardonian/hct-ametros-fieldwork",
+      "localSiblingPath": "../hct-ametros-fieldwork",
+      "boundary": "Preserves the live Fieldwork campus/workspace snapshot, three film-room recordings, and fictional Omar Haddad / Marian Mansour rehearsal PDFs. Holds zero live credentials and zero authoritative HCT institutional PII.",
+      "interconnect": "Supplies verified media provenance (EV-008) and repaired static campus assets referenced by Hardonian/apex-career-readiness; rehearsal PDFs never satisfy DOC-01..DOC-06 in Hardonian/apex-readiness-evidence."
+    },
+    {
+      "id": "apex-simulation",
+      "name": "apex-career-readiness",
+      "owner": "Hardonian",
+      "visibility": "public",
+      "role": "Full interactive Project APEX simulation (React + TypeScript + Vite + Three.js)",
+      "url": "https://github.com/Hardonian/apex-career-readiness",
+      "localSiblingPath": "../apex-career-readiness",
+      "boundary": "Single typed content layer (src/content/) driving six modes, six 3D zones, commercial simulator, 9-gate DAG board, and Current Reality vs Future Horizon filtering. Never bundles source PDFs, learner PII, or unvalidated scores.",
+      "interconnect": "Ingests zero-PII SHA-256 receipt src/content/vaultVerification.json from Hardonian/apex-readiness-evidence via npm run sync:evidence and links to Hardonian/hct-ametros-fieldwork for EV-001/EV-008 media and offline rehearsal context."
+    },
+    {
+      "id": "evidence-vault",
+      "name": "apex-readiness-evidence",
+      "owner": "Hardonian",
+      "visibility": "private",
+      "role": "Private cryptographic evidence vault for authoritative institutional source PDFs (DOC-01..DOC-06)",
+      "url": "https://github.com/Hardonian/apex-readiness-evidence",
+      "localSiblingPath": "../apex-readiness-evidence",
+      "boundary": "GitHub-permission-enforced vault for confidential HCT source PDFs (sources/ is gitignored until data-owner approval). Produces zero-PII verification.json receipts only.",
+      "interconnect": "Holds DOC-01..DOC-06 manifest and verify_sources.py; exports zero-PII verification.json consumed by Hardonian/apex-career-readiness. Fictional rehearsal PDFs from Hardonian/hct-ametros-fieldwork are strictly excluded."
+    }
+  ],
+  "mediaShard": {
+    "evidenceRef": "EV-008",
+    "validationState": "available-unvalidated",
+    "note": "Mirrored verbatim from the live Film room. Recordings are demonstration material only and never satisfy pilot gates or competency scoring.",
+    "assets": [
+      {
+        "path": "site/campus/media/archive-chapters.vtt",
+        "bytes": 515,
+        "sha256": "8e5d19da72d227472effbb9453becf8dbcbbefa93f231b30dad3d15562958b46"
+      },
+      {
+        "path": "site/campus/media/archive.jpg",
+        "bytes": 46040,
+        "sha256": "d046087ee9a21f00704ed9bff0d6ce237f537f6b5044a19e82b23a79c42a898f"
+      },
+      {
+        "path": "site/campus/media/archive.mp4",
+        "bytes": 15190030,
+        "sha256": "6c56c47bc306bb22de08ec8a31bffbf616ea60e4692b266afd41558639e56707"
+      },
+      {
+        "path": "site/campus/media/archive.txt",
+        "bytes": 2007,
+        "sha256": "9a07fd5a32959757048ef1134f80f8b7e8ba601247b87bb5b41d8d6a3a265716"
+      },
+      {
+        "path": "site/campus/media/archive.vtt",
+        "bytes": 1785,
+        "sha256": "fd2fb532f00df29aee56fb3d466b66f44e0a42e3ce1fc8ccf7334da6fa877184"
+      },
+      {
+        "path": "site/campus/media/broll.jpg",
+        "bytes": 137892,
+        "sha256": "d544b5ea134eb2742d2f105dcc8fbc0093b3b259d557c41086a2111c7ad6f9f3"
+      },
+      {
+        "path": "site/campus/media/broll.mp4",
+        "bytes": 1596731,
+        "sha256": "7e3d110c38664a66723742c820a14d4612f7eb12b8f9027e8799c69db518188c"
+      },
+      {
+        "path": "site/campus/media/broll.txt",
+        "bytes": 559,
+        "sha256": "12c5fe2061156aa0cac44f176882a0058b2bc285d124765dca224b4c6cc6a791"
+      },
+      {
+        "path": "site/campus/media/broll.vtt",
+        "bytes": 382,
+        "sha256": "810aec8ad75c5db6c4266fbadc7eb1cb2d6d527fc671344a22faf43b7df1d7f2"
+      },
+      {
+        "path": "site/campus/media/omar-chapters.vtt",
+        "bytes": 303,
+        "sha256": "c29144fb4a91ce0b742c4984f9f4e26df02403934d8fa081dbbbec5d2e98062e"
+      },
+      {
+        "path": "site/campus/media/omar.jpg",
+        "bytes": 156625,
+        "sha256": "e90ed683b0a3d49c12d4b2b1d8df044143a2b956b133dd755006ec5c9f13cd80"
+      },
+      {
+        "path": "site/campus/media/omar.mp4",
+        "bytes": 1797146,
+        "sha256": "2a5bece2fe1e1e4e81175d63fb174095e6c95a7823472384aec797d838214110"
+      },
+      {
+        "path": "site/campus/media/omar.txt",
+        "bytes": 1679,
+        "sha256": "ce12033bcd6306653141a5ee64841b1f13e51c7167f5d35680d9e2e17c57ee5a"
+      },
+      {
+        "path": "site/campus/media/omar.vtt",
+        "bytes": 1838,
+        "sha256": "0e49fa08d6788dfa474a819c72bc82c6303f5926bbb6e6e02eabec221f9e181f"
+      }
+    ]
+  },
+  "personaCrosswalk": [
+    {
+      "id": "omar",
+      "displayName": "Omar Haddad",
+      "kind": "fictional-rehearsal-learner",
+      "origin": "Fictional adaptation of the International Development Partnerships Co-op kit (originally named Scott Fraser) at Cedar Quay Partnerships (Toronto / Amman).",
+      "mediaRef": "site/campus/media/omar.mp4",
+      "note": "Used across both the live Fieldwork campus and Project APEX learner journey. The 24/28 (85.7%) scorecard in omar-07-scorecard.pdf is an illustrative teaching example only, never a validated institutional outcome."
+    },
+    {
+      "id": "marian",
+      "displayName": "Marian Mansour",
+      "kind": "fictional-rehearsal-learner",
+      "origin": "Fictional Dubai logistics dispatch handover learner newly adapted for the Fieldwork portable rehearsal pack.",
+      "mediaRef": null,
+      "note": "Rehearses English/draft Arabic text-mode parity; bilingual reviewer and HCT staging tests remain unverified (Gate G-08)."
+    },
+    {
+      "id": "mariam-ahmed",
+      "displayName": "Mariam (avatar guide) & Ahmed (learner)",
+      "kind": "archive-film-characters",
+      "origin": "Earlier illustrated logistics walkthrough preserved in the Film room archive.",
+      "mediaRef": "site/campus/media/archive.mp4",
+      "note": "Project APEX's second learner journey tracks Mariam from the Film room listing alongside Ahmed; distinct from Marian Mansour in the portable rehearsal pack."
+    }
+  ],
+  "documentCrosswalk": [
+    {
+      "vaultDocId": "DOC-01",
+      "vaultFile": "01_Pre_Job_Description.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/omar-01-role.pdf",
+        "site/campus/files/marian-01-role.pdf"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-04"],
+      "note": "Fictional rehearsal role descriptions in hct-ametros-fieldwork illustrate the workflow; DOC-01 in apex-readiness-evidence awaits the authoritative institutional PDF."
+    },
+    {
+      "vaultDocId": "DOC-02",
+      "vaultFile": "02_Pre_Resume.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/omar-02-pre-resume.pdf",
+        "site/campus/files/marian-02-pre-resume.pdf"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-04"],
+      "note": "Fictional pre-placement resumes do not substitute for institutional learner baseline submissions."
+    },
+    {
+      "vaultDocId": "DOC-03",
+      "vaultFile": "03_Post_Resume.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/omar-03-post-resume.pdf",
+        "site/campus/files/marian-03-post-resume.pdf"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-04"],
+      "note": "Fictional post-placement resumes illustrate revision structure only."
+    },
+    {
+      "vaultDocId": "DOC-04",
+      "vaultFile": "04_Post_Placement_Report.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/omar-04-placement-report.pdf",
+        "site/campus/files/marian-04-placement-report.pdf",
+        "site/campus/files/omar-05-partner-brief.pdf",
+        "site/campus/files/omar-06-counts.csv",
+        "site/campus/files/omar-07-scorecard.pdf"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-04", "G-05"],
+      "note": "Illustrative scorecard (24/28) and reconstructed partner exhibits are teaching examples; Gate G-05 still requires an approved HCT rubric and calibration record."
+    },
+    {
+      "vaultDocId": "DOC-05",
+      "vaultFile": "05_Presenter_Cue_Card.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/scott-demo-guide.pdf"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-01", "G-06"],
+      "note": "Scott's timed rehearsal cue card is public demo guidance; DOC-05 tracks the authorised institutional presenter brief."
+    },
+    {
+      "vaultDocId": "DOC-06",
+      "vaultFile": "06_Facilitator_Run_Sheet.pdf",
+      "rehearsalFiles": [
+        "site/campus/files/career-readiness-demo-pack.zip"
+      ],
+      "rehearsalFictionalOnly": true,
+      "satisfiesVaultSlot": false,
+      "relatedGates": ["G-04", "G-06"],
+      "note": "Rehearsal pack START_HERE.txt documents workshop procedure; DOC-06 tracks the approved institutional facilitator run sheet."
+    }
+  ],
+  "adjacentReferenceRepos": [
+    {
+      "name": "Cred-bridge",
+      "owner": "Hardonian",
+      "visibility": "public",
+      "url": "https://github.com/Hardonian/Cred-bridge",
+      "status": "adjacent-reference",
+      "partOfCurrentHctPilot": false,
+      "relevance": "Shared international credentialing reference architecture (LTI 1.3 Advantage, 1EdTech CASE 1.1, Open Badges 3.0, CLR 2.0) informing Future Horizon interoperability."
+    },
+    {
+      "name": "WorkWorld",
+      "owner": "Hardonian",
+      "visibility": "public",
+      "url": "https://github.com/Hardonian/WorkWorld",
+      "status": "adjacent-reference",
+      "partOfCurrentHctPilot": false,
+      "relevance": "Stateful operational work simulation grading business state rather than narrative polish; adjacent reference for Future Horizon workplace districts."
+    },
+    {
+      "name": "workflow-pilot-evidence",
+      "owner": "Hardonian",
+      "visibility": "private",
+      "url": "https://github.com/Hardonian/workflow-pilot-evidence",
+      "status": "adjacent-reference",
+      "partOfCurrentHctPilot": false,
+      "relevance": "Offline manual-vs-assisted workflow pilot measurement kit; methodology inspiration only, not part of HCT pilot evidence."
+    },
+    {
+      "name": "Venture4ward",
+      "owner": "Hardonian",
+      "visibility": "private",
+      "url": "https://github.com/Hardonian/Venture4ward",
+      "status": "adjacent-reference",
+      "partOfCurrentHctPilot": false,
+      "relevance": "Lightweight interoperable LMS reference workspace (VentureForge Academy); outside the HCT Blackboard / Yuta pilot scope."
+    }
+  ]
+}
