@@ -2,7 +2,9 @@
 
 Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readiness** experience, plus the unpacked portable presentation pack and ecosystem interconnect. This is a source-of-truth snapshot for IDE iteration — not a redesign and not a fabricated rebuild.
 
-**Published mirror:** https://hardonian.github.io/hct-ametros-fieldwork/ — GitHub Pages build of this repository. `scripts/build-pages.py` rewrites the live host's absolute paths to repository-relative paths without editing source files. The hub, `/campus/`, `/portable/` and all downloaded assets work from the Pages URL.
+**Published mirror:** https://hardonian.github.io/hct-ametros-fieldwork/ — GitHub Pages build of this repository. `scripts/build-pages.py` rewrites the live host's absolute paths to repository-relative paths without editing source files. The hub, `/campus/` (`/site/campus/`), `/portable/`, and all downloaded assets work from the Pages URL.
+
+**Go-live runbook:** See [docs/GO_LIVE_READINESS.md](docs/GO_LIVE_READINESS.md) for what is technically complete vs. the external institutional gates required before student enrolment.
 
 Known limitation: `site/workspace/` is a Next.js snapshot. Its lazy chunks and `/api/workspace` endpoint assume a root-hosted dynamic application, so on the static Pages subpath the workspace shows its mirrored content but an API error banner. Interactive record editing is not available in the static mirror; the authoritative dynamic service remains the hosted site.
 

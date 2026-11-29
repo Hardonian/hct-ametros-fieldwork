@@ -77,6 +77,20 @@ def rewrite(html: Path) -> tuple[int, list[str]]:
     return count, missed
 
 
+def write_redirect(dst: Path, target: str, title: str) -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(
+        f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+        f'<meta name="robots" content="noindex,nofollow">'
+        f'<meta http-equiv="refresh" content="0;url={target}">'
+        f'<title>{title}</title></head>'
+        f'<body><p>Redirecting to <a href="{target}">{target}</a>…</p>'
+        f'<script>location.replace({target!r});</script></body></html>\n',
+        encoding='utf-8',
+        newline='\n',
+    )
+
+
 def main() -> int:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -94,6 +108,12 @@ def main() -> int:
         total += count
         missed_all.extend(missed)
         print(f'rewrote {count:2} paths in {html.relative_to(OUT)}')
+
+    # Provide clean short-path entrypoints on GitHub Pages (/campus/ and /workspace/)
+    # without touching source-only files in the repository root.
+    write_redirect(OUT / 'campus' / 'index.html', '../site/campus/', 'Fieldwork Campus')
+    write_redirect(OUT / 'workspace' / 'index.html', '../site/workspace/', 'Pilot Readiness Workspace')
+
     print(f'\n{total} absolute paths rewritten; {len(missed_all)} unresolved')
     for m in missed_all:
         print('  UNRESOLVED', m)

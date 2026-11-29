@@ -23,6 +23,7 @@
       "visibility": "public",
       "role": "Verbatim live-site mirror, media archive (EV-008), and offline fictional rehearsal pack",
       "url": "https://github.com/Hardonian/hct-ametros-fieldwork",
+      "liveUrl": "https://hardonian.github.io/hct-ametros-fieldwork/",
       "localSiblingPath": "../hct-ametros-fieldwork",
       "boundary": "Preserves the live Fieldwork campus/workspace snapshot, three film-room recordings, and fictional Omar Haddad / Marian Mansour rehearsal PDFs. Holds zero live credentials and zero authoritative HCT institutional PII.",
       "interconnect": "Supplies verified media provenance (EV-008) and repaired static campus assets referenced by Hardonian/apex-career-readiness; rehearsal PDFs never satisfy DOC-01..DOC-06 in Hardonian/apex-readiness-evidence."
@@ -34,6 +35,8 @@
       "visibility": "public",
       "role": "Full interactive Project APEX simulation (React + TypeScript + Vite + Three.js)",
       "url": "https://github.com/Hardonian/apex-career-readiness",
+      "liveUrl": "https://apex-career-readiness.vercel.app/",
+      "pagesUrl": "https://hardonian.github.io/apex-career-readiness/",
       "localSiblingPath": "../apex-career-readiness",
       "boundary": "Single typed content layer (src/content/) driving six modes, six 3D zones, commercial simulator, 9-gate DAG board, and Current Reality vs Future Horizon filtering. Never bundles source PDFs, learner PII, or unvalidated scores.",
       "interconnect": "Ingests zero-PII SHA-256 receipt src/content/vaultVerification.json from Hardonian/apex-readiness-evidence via npm run sync:evidence and links to Hardonian/hct-ametros-fieldwork for EV-001/EV-008 media and offline rehearsal context."

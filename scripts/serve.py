@@ -5,6 +5,8 @@ Routes:
   /                  -> ./index.html (Ecosystem Hub)
   /campus/...        -> ./site/campus/...
   /workspace[/...]   -> ./site/workspace/index.html
+  /_next/...         -> ./site/workspace/_next/...
+  /favicon.svg       -> ./site/workspace/favicon.svg
   /portable/...      -> ./portable/...
   /docs/...          -> ./docs/...
 """
@@ -30,6 +32,10 @@ class EcosystemHandler(http.server.SimpleHTTPRequestHandler):
             rel = "site" + norm
         elif norm == "/workspace" or norm.startswith("/workspace/"):
             rel = "site/workspace/index.html"
+        elif norm.startswith("/_next/"):
+            rel = "site/workspace" + norm
+        elif norm == "/favicon.svg":
+            rel = "site/workspace/favicon.svg"
         else:
             rel = norm.lstrip("/")
 

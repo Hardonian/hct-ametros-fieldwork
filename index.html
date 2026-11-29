@@ -142,7 +142,7 @@
       <article class="card">
         <span class="tag">SSR baseline snapshot</span>
         <h2>Pilot Workspace (<code>/workspace/</code>)</h2>
-        <p>Mirrored SSR HTML snapshot of the live <code>/workspace</code> readiness board (0/9 gates, 0/21 records). Note: external Next/Vinext <code>/_next/static/*</code> chunks are not mirrored locally.</p>
+        <p>Mirrored SSR snapshot of the live <code>/workspace</code> readiness board (0/9 gates, 0/21 records) including local <code>/_next/static/*</code> styles and scripts. Read-only static mirror; live record edits remain on the hosted app.</p>
         <a class="btn secondary" href="/workspace/">Open workspace snapshot</a>
       </article>
     </section>
@@ -156,7 +156,10 @@
         <span class="tag">Public · Full simulation</span>
         <h2>Hardonian/apex-career-readiness</h2>
         <p>IDE-first React + TypeScript + Three.js application with 6 modes, 6 zones, commercial assumption simulator, 9-gate DAG board, and zero-PII vault receipt bridge.</p>
-        <a class="btn secondary" href="https://github.com/Hardonian/apex-career-readiness" target="_blank" rel="noreferrer">Open GitHub repo ↗</a>
+        <div class="links">
+          <a class="btn" href="https://apex-career-readiness.vercel.app/" target="_blank" rel="noreferrer">Open live APEX app ↗</a>
+          <a class="btn secondary" href="https://github.com/Hardonian/apex-career-readiness" target="_blank" rel="noreferrer">GitHub repo ↗</a>
+        </div>
       </article>
 
       <article class="card">
@@ -175,6 +178,7 @@
     </section>
 
     <div class="links">
+      <a class="btn secondary" href="docs/GO_LIVE_READINESS.md">Go-Live Readiness Runbook</a>
       <a class="btn secondary" href="ECOSYSTEM.json">Inspect ECOSYSTEM.json</a>
       <a class="btn secondary" href="docs/ECOSYSTEM_ARCHITECTURE.md">Read Architecture Doc</a>
       <a class="btn secondary" href="site/MIRROR-MANIFEST.json">Inspect MIRROR-MANIFEST.json</a>
