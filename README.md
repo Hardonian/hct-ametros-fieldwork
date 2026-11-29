@@ -2,6 +2,8 @@
 
 Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readiness** experience, plus the unpacked portable presentation pack and ecosystem interconnect. This is a source-of-truth snapshot for IDE iteration — not a redesign and not a fabricated rebuild.
 
+**Iterable live application:** https://hardonian.github.io/apex-career-readiness/ — GitHub Pages build of the APEX app. This mirror remains the source-of-truth snapshot; the Pages site is the working product.
+
 ## Connected repositories
 
 Canonical relationship and trust boundaries: [`Hardonian/apex-career-readiness/docs/REPO-MAP.md`](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/REPO-MAP.md) (plus [docs/ECOSYSTEM_ARCHITECTURE.md](docs/ECOSYSTEM_ARCHITECTURE.md) and [ECOSYSTEM.json](ECOSYSTEM.json) in this repo).
