@@ -8,7 +8,7 @@ This runbook separates **completed technical & deployment readiness** across the
 
 | Surface | Status | URL / Command | Notes |
 |---|---|---|---|
-| **Project APEX (Primary Live App)** | Live (Vercel + GitHub Pages) | https://apex-career-readiness.vercel.app/ · https://hardonian.github.io/apex-career-readiness/ | Built from `Hardonian/apex-career-readiness`; `tsc --noEmit`, `vitest run` (28/28), `vite build`, and CI green. |
+| **Project APEX (Primary Live App)** | Live (Vercel + GitHub Pages) | https://apex-career-readiness.vercel.app/ · https://hardonian.github.io/apex-career-readiness/ | Built from `Hardonian/apex-career-readiness`; `tsc --noEmit`, `vitest run` (62/62), `vite build`, and CI green. |
 | **Fieldwork Mirror & Rehearsal Pack** | Live (GitHub Pages) | https://hardonian.github.io/hct-ametros-fieldwork/ | Hub, `/campus/` (`/site/campus/`), `/portable/`, `/workspace/` (`/site/workspace/`), `ECOSYSTEM.json`, zero local 404s, CI green. |
 | **Private Evidence Vault** | Ready & Armed (PRIVATE) | `Hardonian/apex-readiness-evidence` | `verify_sources.py --lock`, `%PDF-` validation, zero-PII `verification.json` handoff, unit tests (5/5) & CI green. |
 | **Cross-Repo Integrity Bridge** | Verified | `python3 scripts/verify.py --check-siblings` & `check-interconnect.py` | 117/117 SHA-256 checksums verified; zero PII or fictional PDF leakage into vault; `0/9` baseline preserved honestly. |
