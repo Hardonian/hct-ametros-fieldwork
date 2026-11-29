@@ -18,6 +18,8 @@ Recoverable source mirror of the live **Fieldwork · HCT × Ametros Pilot Readin
 site/campus/      exact live campus app (HTML/CSS/JS, persona-data.json, media, files)
 site/workspace/   exact live pilot-readiness workspace page
 site/campus/downloads/  local copies of the PDFs the live host 404s on (see Evidence gaps)
+site/campus/{simulator,world,leadership,workshop,documents}.js  modules shipped in the
+                  portable pack but missing on the live campus host (see Evidence gaps)
 portable/         unpacked Fieldwork-Presentation.zip — full offline pack:
                   world/workshop/simulator/leadership JS, CSS, campus-map.webp,
                   Omar + Marian PDFs, captioned field recordings, CSV
@@ -41,12 +43,13 @@ Refresh the mirror from the live host:
 
 ```bash
 python3 scripts/mirror-live-site.py site
-sha256sum $(find . -type f ! -name MANIFEST.sha256 | sort) > MANIFEST.sha256
+find . -path ./.git -prune -o -type f ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 sha256sum > MANIFEST.sha256
 ```
 
 ## Evidence gaps (honest baseline)
 
 - `persona-data.json` references 13 `/campus/downloads/*.pdf|zip` paths that return **404 on the live host**. Working copies are supplied under `site/campus/downloads/` from the portable pack; the live deployment still needs those paths fixed. No score, claim or outcome was invented to fill the gap.
+- Browser verification of the live campus produced 404s for `simulator.js` and `world.js`. Exact copies from the shipped portable pack are included in `site/campus/`, so the local mirror renders without those errors; the live host still needs them published.
 - `https://yuta.ametroslearning.com/sign-in` is an external live Yuta link. No credentials, tokens or private learner data are included here.
 - The experience is a faculty-rehearsal prototype: recorded demonstrations and worked examples are labelled as such; nothing here asserts validated institutional outcomes.
 - Live site serves `noindex,nofollow`; this mirror preserves that metadata. Keep it private until publication is explicitly approved.

@@ -38,11 +38,12 @@ ce12033bcd6306653141a5ee64841b1f13e51c7167f5d35680d9e2e17c57ee5a  ./portable/med
 82543b2060f50ccdf9807dc4f759cc91d6c478a99ad046c922d72e3cba9518ce  ./portable/workshop.css
 f27d188360dc1cfb81456b5f77da127faefa772b7963230392e07b61e7459d23  ./portable/workshop.js
 2961288291560d0458e742100aafbc274ff383b18087b9182aa7672c33b4f156  ./portable/world.js
-54aff8be7ce80a04f6bb84464764b5e25269f7773595b4027bb1bde856c2f8b5  ./README.md
+68e6c901a9a1f6c1d999029260bfa95533f750a0bee0b54e408939c9a29e6f89  ./README.md
 083c9e093693d26bdec37ef90bab24b85efd351c7640b9a24c1ac693706adedd  ./scripts/mirror-live-site.py
 6d046735ace3b826148c89887c09041795efe3a73e4db46817e3f8b3b8ab0ba3  ./site/campus/campus.css
 de590f48fdceea8583033139b54660d0511fb1dbdcc34afc103e92d95038b4a4  ./site/campus/campus.js
 9753f53259c19ebd52dac1e0ecb7f71fb554c2fa71cf65b0711fc01f3b043d2d  ./site/campus/campus-map.webp
+81c218210768bb5f7657d9055c38c49cf5dcb2c356551b931a4e0f7f84b956a3  ./site/campus/documents.js
 90ad7e93f0e91c235aea22d73bccdd5ae06fc10f9216dfe56acb784524f1ee37  ./site/campus/downloads/career-readiness-demo-pack.zip
 ba89d4ac1b5ed16d53f5299b0a989d1b4be71805dac1a988e6f52c5d63c435dd  ./site/campus/downloads/marian-01-role.pdf
 8f8eff4ada7cf9cf34ecad1176bff8ec34d568811e780858cd6cb1700f95c522  ./site/campus/downloads/marian-02-pre-resume.pdf
@@ -61,6 +62,7 @@ daacaf4ecaebc29855fb3c522635c21c6de13634e35f52f7205799a3493689fc  ./site/campus/
 1000055460e15db8d080c7b05d2085ace4d07fa6c83e199b9c07bb3586638f6e  ./site/campus/files/omar-07-scorecard.pdf
 5ea8b24d15d90b6a8a21dc53f751fceafd08331515a6cb6a6a8c91a5b93e4905  ./site/campus/files/scott-demo-guide.pdf
 2e9a02186c6c49a8795050542a728395a0e62d167ef75b3c7c8d37b5444a1b54  ./site/campus/index.html
+6103558bad60a3700c4a8cea3bb7bf00e99c45dee8e6762438562581daeb0888  ./site/campus/leadership.js
 430f696c84915f7ccada5d3d3617ae2caf710ee6708860c88594a1271d32ea01  ./site/campus/mark.svg
 d046087ee9a21f00704ed9bff0d6ce237f537f6b5044a19e82b23a79c42a898f  ./site/campus/media/archive.jpg
 6c56c47bc306bb22de08ec8a31bffbf616ea60e4692b266afd41558639e56707  ./site/campus/media/archive.mp4
@@ -75,5 +77,8 @@ e90ed683b0a3d49c12d4b2b1d8df044143a2b956b133dd755006ec5c9f13cd80  ./site/campus/
 ce12033bcd6306653141a5ee64841b1f13e51c7167f5d35680d9e2e17c57ee5a  ./site/campus/media/omar.txt
 0e49fa08d6788dfa474a819c72bc82c6303f5926bbb6e6e02eabec221f9e181f  ./site/campus/media/omar.vtt
 688eddb1e5bc43ad2612d9e3762b2fe2ce888d02093e349668419eaaad4ced9e  ./site/campus/persona-data.json
+50fe9088cedbffbe2c4e5e530ed276a649f69d73576bc2505b246c8885a0f08c  ./site/campus/simulator.js
+f27d188360dc1cfb81456b5f77da127faefa772b7963230392e07b61e7459d23  ./site/campus/workshop.js
+2961288291560d0458e742100aafbc274ff383b18087b9182aa7672c33b4f156  ./site/campus/world.js
 2031a01b18850cc63eb13921f380a416de92ede1388460b92683c4d47aceae49  ./site/MIRROR-MANIFEST.json
 2094822987d9a4e5d091d81170f7d39e9839c8ca02e8a25bac3eb65e0248fb7b  ./site/workspace/index.html
