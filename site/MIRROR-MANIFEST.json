@@ -1,0 +1,204 @@
+{
+  "base": "https://hct-ametros-readiness.hardonia.chatgpt.site",
+  "started_utc": "2026-11-29T02:10:31.848652+00:00",
+  "files": [
+    {
+      "path": "campus/index.html",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/",
+      "bytes": 4814,
+      "sha256": "2e9a02186c6c49a8795050542a728395a0e62d167ef75b3c7c8d37b5444a1b54"
+    },
+    {
+      "path": "workspace/index.html",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/workspace/",
+      "bytes": 40486,
+      "sha256": "2094822987d9a4e5d091d81170f7d39e9839c8ca02e8a25bac3eb65e0248fb7b"
+    },
+    {
+      "path": "campus/campus-map.webp",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/campus-map.webp",
+      "bytes": 68600,
+      "sha256": "9753f53259c19ebd52dac1e0ecb7f71fb554c2fa71cf65b0711fc01f3b043d2d"
+    },
+    {
+      "path": "campus/media/omar.mp4",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/omar.mp4",
+      "bytes": 1797146,
+      "sha256": "2a5bece2fe1e1e4e81175d63fb174095e6c95a7823472384aec797d838214110"
+    },
+    {
+      "path": "campus/media/omar.jpg",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/omar.jpg",
+      "bytes": 156625,
+      "sha256": "e90ed683b0a3d49c12d4b2b1d8df044143a2b956b133dd755006ec5c9f13cd80"
+    },
+    {
+      "path": "campus/media/omar.vtt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/omar.vtt",
+      "bytes": 1838,
+      "sha256": "0e49fa08d6788dfa474a819c72bc82c6303f5926bbb6e6e02eabec221f9e181f"
+    },
+    {
+      "path": "campus/media/omar.txt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/omar.txt",
+      "bytes": 1679,
+      "sha256": "ce12033bcd6306653141a5ee64841b1f13e51c7167f5d35680d9e2e17c57ee5a"
+    },
+    {
+      "path": "campus/media/archive.mp4",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/archive.mp4",
+      "bytes": 15190030,
+      "sha256": "6c56c47bc306bb22de08ec8a31bffbf616ea60e4692b266afd41558639e56707"
+    },
+    {
+      "path": "campus/media/archive.jpg",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/archive.jpg",
+      "bytes": 46040,
+      "sha256": "d046087ee9a21f00704ed9bff0d6ce237f537f6b5044a19e82b23a79c42a898f"
+    },
+    {
+      "path": "campus/media/archive.vtt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/archive.vtt",
+      "bytes": 1785,
+      "sha256": "fd2fb532f00df29aee56fb3d466b66f44e0a42e3ce1fc8ccf7334da6fa877184"
+    },
+    {
+      "path": "campus/media/archive.txt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/archive.txt",
+      "bytes": 2007,
+      "sha256": "9a07fd5a32959757048ef1134f80f8b7e8ba601247b87bb5b41d8d6a3a265716"
+    },
+    {
+      "path": "campus/media/broll.mp4",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/broll.mp4",
+      "bytes": 1596731,
+      "sha256": "7e3d110c38664a66723742c820a14d4612f7eb12b8f9027e8799c69db518188c"
+    },
+    {
+      "path": "campus/media/broll.jpg",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/broll.jpg",
+      "bytes": 137892,
+      "sha256": "d544b5ea134eb2742d2f105dcc8fbc0093b3b259d557c41086a2111c7ad6f9f3"
+    },
+    {
+      "path": "campus/media/broll.vtt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/broll.vtt",
+      "bytes": 382,
+      "sha256": "810aec8ad75c5db6c4266fbadc7eb1cb2d6d527fc671344a22faf43b7df1d7f2"
+    },
+    {
+      "path": "campus/media/broll.txt",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/broll.txt",
+      "bytes": 559,
+      "sha256": "12c5fe2061156aa0cac44f176882a0058b2bc285d124765dca224b4c6cc6a791"
+    },
+    {
+      "path": "campus/files/Fieldwork-Presentation.zip",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/files/Fieldwork-Presentation.zip",
+      "bytes": 19868467,
+      "sha256": "daacaf4ecaebc29855fb3c522635c21c6de13634e35f52f7205799a3493689fc"
+    },
+    {
+      "path": "campus/files/career-readiness-demo-pack.zip",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/files/career-readiness-demo-pack.zip",
+      "bytes": 665558,
+      "sha256": "90ad7e93f0e91c235aea22d73bccdd5ae06fc10f9216dfe56acb784524f1ee37"
+    },
+    {
+      "path": "campus/files/scott-demo-guide.pdf",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/files/scott-demo-guide.pdf",
+      "bytes": 113811,
+      "sha256": "5ea8b24d15d90b6a8a21dc53f751fceafd08331515a6cb6a6a8c91a5b93e4905"
+    },
+    {
+      "path": "campus/files/omar-07-scorecard.pdf",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/files/omar-07-scorecard.pdf",
+      "bytes": 95504,
+      "sha256": "1000055460e15db8d080c7b05d2085ace4d07fa6c83e199b9c07bb3586638f6e"
+    },
+    {
+      "path": "campus/mark.svg",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/mark.svg",
+      "bytes": 203,
+      "sha256": "430f696c84915f7ccada5d3d3617ae2caf710ee6708860c88594a1271d32ea01"
+    },
+    {
+      "path": "campus/campus.css",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/campus.css",
+      "bytes": 10151,
+      "sha256": "6d046735ace3b826148c89887c09041795efe3a73e4db46817e3f8b3b8ab0ba3"
+    },
+    {
+      "path": "campus/campus.js",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/campus.js",
+      "bytes": 12998,
+      "sha256": "de590f48fdceea8583033139b54660d0511fb1dbdcc34afc103e92d95038b4a4"
+    },
+    {
+      "path": "campus/index.html",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/index.html",
+      "bytes": 4814,
+      "sha256": "2e9a02186c6c49a8795050542a728395a0e62d167ef75b3c7c8d37b5444a1b54"
+    },
+    {
+      "path": "campus/persona-data.json",
+      "source": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/persona-data.json",
+      "bytes": 41786,
+      "sha256": "688eddb1e5bc43ad2612d9e3762b2fe2ce888d02093e349668419eaaad4ced9e"
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/media/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-01-role.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-02-pre-resume.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-03-post-resume.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-04-placement-report.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/marian-01-role.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/marian-02-pre-resume.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/marian-03-post-resume.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/marian-04-placement-report.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-05-partner-brief.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/omar-07-scorecard.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/scott-demo-guide.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://hct-ametros-readiness.hardonia.chatgpt.site/campus/downloads/career-readiness-demo-pack.zip",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}
