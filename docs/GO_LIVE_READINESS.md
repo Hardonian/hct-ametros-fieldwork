@@ -2,6 +2,8 @@
 
 This runbook separates **completed technical & deployment readiness** across the three repositories from the **external institutional approvals and evidence** required before live student enrolment.
 
+Canonical reference docs in [`Hardonian/apex-career-readiness`](https://github.com/Hardonian/apex-career-readiness): [GTM Playbook](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/GTM_PLAYBOOK.md) · [Design System](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/DESIGN_SYSTEM.md) · [Content Governance](https://github.com/Hardonian/apex-career-readiness/blob/main/docs/CONTENT_GOVERNANCE.md).
+
 ---
 
 ## 1. Technical & Deployment Readiness (COMPLETE)
