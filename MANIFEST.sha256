@@ -2,10 +2,11 @@
 ffcd72b1dd8ada98ef9f4357b1039b15ef83d3ff06afa52f8e160753dd3b5023  ./.github/workflows/ci.yml
 a6774fb270339c08aeca239ef09224f1098308764b43b1d1800db4d1b168084c  ./.github/workflows/deploy-pages.yml
 99842f09f80a19240d64d976b88c173214e11908ea59e69cdc5f2713a8b686a2  ./.gitignore
-13668c8c45f1303eccb19d6ae104f4810f2b7e28255557f9723c59c5bc754236  ./ECOSYSTEM.json
-86f3fec161e6404fbd8d24fca4cf152b4f86e65aa6bb4d149d7b6bd8d2771aa9  ./README.md
+face81e7ac080c7b29659c245f17c9e5a865f93237ee6668aee97b05f746712e  ./ECOSYSTEM.json
+f20350a2527ba79f251c2bbe5ab5784783348e971ec9e13e8dea62c475a03cb7  ./README.md
 e321e817f34ff56f1ad75fde1a79fbd360beee2299267bb6037315ec7aadb328  ./docs/ECOSYSTEM_ARCHITECTURE.md
-fdf9d27a38e5e19c723be5f2fa06b96f173f634e5163d3627b87a9aa33c75ed4  ./index.html
+ecf44f4f323d44de9e3a556f1e24d8497b9e8396f6b690ade2b6a10620ad46bb  ./docs/GO_LIVE_READINESS.md
+c4dc43e960fa00eb0d9fbd9413367fb222c40e02f739cd800b7888fe013269df  ./index.html
 9753f53259c19ebd52dac1e0ecb7f71fb554c2fa71cf65b0711fc01f3b043d2d  ./portable/campus-map.webp
 6d046735ace3b826148c89887c09041795efe3a73e4db46817e3f8b3b8ab0ba3  ./portable/campus.css
 de590f48fdceea8583033139b54660d0511fb1dbdcc34afc103e92d95038b4a4  ./portable/campus.js
@@ -46,10 +47,10 @@ ce12033bcd6306653141a5ee64841b1f13e51c7167f5d35680d9e2e17c57ee5a  ./portable/med
 82543b2060f50ccdf9807dc4f759cc91d6c478a99ad046c922d72e3cba9518ce  ./portable/workshop.css
 f27d188360dc1cfb81456b5f77da127faefa772b7963230392e07b61e7459d23  ./portable/workshop.js
 2961288291560d0458e742100aafbc274ff383b18087b9182aa7672c33b4f156  ./portable/world.js
-73f55059621e4123ede96e6aa5a1ee80614a62b907fcec57857b9d23de3fdf00  ./scripts/build-pages.py
+252fe5227d0d7a4676e4e75bc50fa16fc3e29c3c4b6beeb265be9192cedf8a8f  ./scripts/build-pages.py
 10e2fbd90ca3b1f8f9df7c247c642d879061e27a3cf9cf245a5e5a4b32fffb27  ./scripts/fetch-workspace-assets.py
 083c9e093693d26bdec37ef90bab24b85efd351c7640b9a24c1ac693706adedd  ./scripts/mirror-live-site.py
-aec88940d6cb16de6ab522bbec11d7d4e021f67e45e0495eb11dcbef5af0106f  ./scripts/serve.py
+aadc36955f24ff92f11c8d919d7b4d1eaa0088be1f3370b3023b07cfa2b9c890  ./scripts/serve.py
 092073ddaa490f59d1ad2bb0fce4059f4594257ab40f4b6772d6b543c5890842  ./scripts/verify.py
 2031a01b18850cc63eb13921f380a416de92ede1388460b92683c4d47aceae49  ./site/MIRROR-MANIFEST.json
 9753f53259c19ebd52dac1e0ecb7f71fb554c2fa71cf65b0711fc01f3b043d2d  ./site/campus/campus-map.webp
