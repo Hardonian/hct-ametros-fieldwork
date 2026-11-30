@@ -99,6 +99,8 @@ def main() -> int:
     shutil.copytree(ROOT / 'portable', OUT / 'portable')
     shutil.copy2(ROOT / 'index.html', OUT / 'index.html')
     shutil.copy2(ROOT / 'ECOSYSTEM.json', OUT / 'ECOSYSTEM.json')
+    if (ROOT / 'robots.txt').is_file():
+        shutil.copy2(ROOT / 'robots.txt', OUT / 'robots.txt')
     shutil.copytree(ROOT / 'docs', OUT / 'docs')
 
     total = 0
